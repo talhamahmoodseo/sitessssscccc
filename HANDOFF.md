@@ -228,7 +228,7 @@ Detailed notes: `ROUND-3-NOTES.md`, `PAGES-REDESIGN-2.md`,
 ## 7. Open work (owner's list, not done yet)
 
 - **On hold: new pages.** Research comes first (owner, round 18). Muse runs Semrush research round 2 (`docs/seo/research-brief-round-2.md`): industry demand, the GEO / AI search cluster, SERP checks, competitor page audit, AI visibility (which brands and sources AI names), lists and directories, backlink gap. Then a page-by-page decision (build / merge / drop / later). The Month 1 list in the keyword map is not approved to build.
-- **Growth plan next steps (Claude):** briefs for the white label page and the "Editorial HQ vs Editorial.Link" page, Blog post 2: the study of 120 AI answers (Muse's AI prompts log). Owner sends LinkedIn and Crunchbase URLs for `sameAs` in `Seo.tsx`.
+- **Growth plan next steps (Claude):** the brief for the white label page. Blog post 2: a study of who AI tools recommend and why, written from the market's point of view, never with our own score (rule 13). The "Editorial HQ vs Editorial.Link" page is dropped (rule 13). Owner sends LinkedIn and Crunchbase URLs for `sameAs` in `Seo.tsx`.
 - **About page hero tiles** (`src/pages/about/content.ts` → `hero.tiles`: "+212% B2B SaaS", "DR 74 E-commerce", "Top 3 local map pack, Home services", "26 / 42 AI answers", "4× referring domains", "14 / 14 links indexed") are not tied to a case study and one is for the parked Home Services niche. Check with the owner (rule 6) and replace them with figures from `lib/cases.ts`.
 
 - **CryptoDesk link mix (round 15), to confirm:** 35 press releases is the owner's figure; the split of the other 65 placements (35 guest posts, 15 niche edits, 15 press features) is still proposed. `src/lib/cases.ts`, see `CASE-STUDY-DRAFTS.md`.
