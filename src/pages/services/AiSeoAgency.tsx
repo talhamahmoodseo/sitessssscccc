@@ -15,7 +15,6 @@ import BeforeAfter from "./brand-mentions/BeforeAfter";
 import Anatomy from "./brand-mentions/Anatomy";
 import Report from "./brand-mentions/Report";
 import Loop from "./brand-mentions/Loop";
-import OwnCheck from "./brand-mentions/OwnCheck";
 import Proof from "./brand-mentions/Proof";
 import Scope from "./brand-mentions/Scope";
 
@@ -91,8 +90,7 @@ const CheckForm = () => {
  * /services/ai-seo-agency (round 20; was /services/brand-mentions, which
  * 301s here in the WordPress theme)
  *
- * Story: the promise → how AI picks who to name (with data) → our own score
- * (0 of 112) → a real result (SmileTutor in the AI Overview) → same question,
+ * Story: the promise → how AI picks who to name (with data) → a real result (SmileTutor in the AI Overview) → same question,
  * six months apart → what a useful mention reads like → how we measure →
  * the monthly loop → off-site only: what we do and don't → client work →
  * fit and price → questions → free AI check.
@@ -107,7 +105,6 @@ const AiSeoAgency = () => (
     />
     <Hero />
     <HowAiDecides />
-    <OwnCheck />
     <Proof />
     <BeforeAfter />
     <Anatomy />

@@ -337,28 +337,6 @@ export const brandMentions = {
     },
   ],
 
-  /* our own baseline: Muse's AI check, 17–18 Nov 2026 (kit tab "3 AI
-     prompts log"). 30 questions per tool; prompts 29–30 ask about Editorial
-     HQ by name, so the 28 recommendation questions per tool are counted. */
-  own: {
-    eyebrow: "We checked ourselves first",
-    h2a: "Our own score:",
-    h2b: "0 out of 112.",
-    lead: "In November we asked ChatGPT, Google AI Mode, Google’s AI Overview and Perplexity the questions buyers ask about agencies like ours. 28 questions per tool, 112 answers. Editorial HQ wasn’t recommended once.",
-    tools: [
-      { k: "ChatGPT", v: 0, of: 28 },
-      { k: "Google AI Mode", v: 0, of: 28 },
-      { k: "Google AI Overview", v: 0, of: 28 },
-      { k: "Perplexity", v: 0, of: 28 },
-    ],
-    points: [
-      "The same handful of agencies came up again and again. Not because of their websites, but because comparison articles, review sites and Reddit threads keep naming them.",
-      "When we asked about Editorial HQ by name, one answer described a different company with a similar name, and gave us its prices and reviews.",
-      "So we’re running the same programme on ourselves that we run for clients, and we re-check every month.",
-    ],
-    note: "Checked 17–18 November 2026. The two questions that ask about Editorial HQ by name are left out of the count.",
-  },
-
   /* real proof: SmileTutor case (lib/cases.ts → evidence) */
   proof: {
     eyebrow: "A real result",

@@ -100,7 +100,7 @@ const BLOG_POSTS = [
       },
       {
         t: "p",
-        c: "We saw the other side of it on our own brand. In November 2026 we asked ChatGPT, Google AI Mode, Google\u2019s AI Overview and Perplexity 30 questions buyers ask about link building agencies: 120 answers in total. Editorial HQ wasn\u2019t recommended once. When we asked about us directly, one answer described a different company with a similar name and gave us its prices and its reviews. That\u2019s what a thin mention footprint looks like from the inside, and it\u2019s the first thing we\u2019re fixing for ourselves.",
+        c: "We see the same pattern in our own AI checks across ChatGPT, Google AI Mode, Google\u2019s AI Overviews and Perplexity. The brands that get recommended most often aren\u2019t the ones with the best websites. They\u2019re the ones that comparison articles, review sites and community threads keep naming.",
       },
       {
         t: "quote",
@@ -113,7 +113,7 @@ const BLOG_POSTS = [
           "Search Google for your brand, minus your own site: \u201cYourBrand\u201d -site:yourbrand.com. Then add the words buyers use, like \u201cYourBrand review\u201d or \u201cYourBrand alternatives\u201d, to find the mentions people actually read.",
           "Set up a mention tool. Ahrefs Content Explorer, Semrush Brand Monitoring, Brand24 or Mention will alert you when your brand is named. Filter out pages that already link to you.",
           "Search your founder\u2019s name and your product names. Writers often name the person or the product, not the company.",
-          "Search the versions people get wrong. Search Console shows what people type to find you. For us it\u2019s searches like \u201chq links\u201d and \u201chq pr\u201d.",
+          "Search the versions people get wrong. Search Console shows what people actually type to find you, misspellings and short forms included.",
           "Go back through your own press. Every interview, podcast, guest appearance and quote from the last two years. Many of them named you and never linked.",
         ],
       },

@@ -79,7 +79,6 @@ export const about = {
       "We started Editorial HQ because too much link building is sold by the spreadsheet: a list of domains, a DR next to each, and very little proof any of it worked.",
       "We do it the slow way. Every site is chosen for one client and checked by hand. Every link sits in an article someone would actually read. And every report shows what the work changed.",
       "Today we work with brands like CapCut, SmileTutor and Ocuco, and with agencies who put our work in front of their own clients. Each of them gets the same standard, and a founder who answers their emails.",
-      "One thing to clear up, because AI tools sometimes mix the names: Editorial HQ (editorialhq.com) is an independent agency. We're not connected to Editorial.Link or any other company with a similar name.",
     ],
   },
 
