@@ -21,15 +21,15 @@ Crypto Exchange Ranked #1 on Google in Dubai in 5 Months
 
 **Your role**
 
-Link building and digital PR: strategy, site vetting, outreach, press
+Link Building & Digital PR Specialist
 
 **Project description**
 
-A Dubai crypto exchange needed to rank for local buying searches owned by Binance, OKX and comparison sites. Crypto is a hard niche: many good sites refuse it, and the ones that accept it are often spam.
+Goal: Rank a Dubai crypto exchange for high-intent local searches dominated by Binance, OKX and comparison sites, in a niche most reputable publishers refuse.
 
-I built 100+ placements on finance, tech and news sites, ran 35+ press releases (including Bitcoin.com News) and got the CEO featured twice in Cointelegraph Magazine.
+Solution: I led a combined link building and digital PR campaign: 100+ placements on finance, technology and news sites, 35+ press releases including Bitcoin.com News, and two CEO features in Cointelegraph Magazine.
 
-Result: #1 on Google for "crypto exchange in dubai" and top 2 for "buy usdt in dubai", five months after the first link went live.
+Impact: #1 on Google for "crypto exchange in dubai" and top 2 for "buy usdt in dubai" within five months of the first placement.
 
 **Skills and deliverables** (pick the closest from Upwork's list)
 
@@ -50,19 +50,19 @@ Link Building · Off-Page SEO · Digital PR / Public Relations · Press Release 
 
 **Project title**
 
-45 Editorial Placements for CapCut's AI Tool Pages
+Page-Level Link Building Campaign for CapCut's AI Tools
 
 **Your role**
 
-Link building: page targeting, site vetting, outreach, reporting
+Link Building Specialist
 
 **Project description**
 
-CapCut's homepage was already strong. Its AI tool pages (background remover, text to speech, auto captions and more) were not, and each one competes with a product built for that single job.
+Goal: Build search authority for CapCut's individual AI tool pages (background remover, text to speech, auto captions and more), each competing against dedicated single-purpose tools.
 
-I built 45 placements aimed at six tool pages: 20 guest posts, 15 niche edits and 10 brand mentions, on creator, marketing and tech sites, all DR 50+. 190 sites reviewed, 52 turned down. Over half the anchors are branded, so the profile stays natural for a global brand.
+Solution: I planned and delivered a page-level link building campaign across six tool pages, combining guest posts, niche edits and brand mentions on vetted creator, marketing and technology publications, all DR 50+.
 
-Every placement reported with its URL, DR and target page.
+Impact: 45 editorial placements, all indexed, with a natural, brand-led anchor profile and full reporting on every link.
 
 **Skills and deliverables** (pick the closest from Upwork's list)
 
