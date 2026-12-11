@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ChatGPT listing photos</title>
+<!-- Square proof photos for the ChatGPT business listing (1200 x 1200, 2x of 600).
+     proof.html#st and #cd. render.cjs exports them. Same editorial style as docs/upwork-portfolio. -->
+<style>
+  @font-face { font-family: IT; src: url(../../node_modules/@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2); font-weight: 100 900; }
+  * { box-sizing:border-box; margin:0; padding:0 }
+  html,body { width:600px; height:600px; overflow:hidden; background:#f4f2ed }
+  body { font-family:IT, system-ui, sans-serif; color:#111; -webkit-font-smoothing:antialiased }
+  .s { position:relative; width:600px; height:600px; padding:34px 38px }
+  .top { display:flex; justify-content:space-between; font-size:11px; color:#6d6a63; padding-bottom:11px; border-bottom:1px solid #111 }
+  .top b { color:#111; font-weight:600; font-size:12px }
+  h1 { font-size:38px; line-height:1.06; font-weight:540; letter-spacing:-.035em; margin-top:22px }
+  .panel { position:absolute; left:38px; right:38px; top:220px; height:220px; border-radius:3px; display:flex; align-items:center; justify-content:center }
+  .card { width:470px; border-radius:5px; padding:11px 14px 8px; box-shadow:0 22px 44px rgb(0 0 0 / .3) }
+  .card .q { display:flex; justify-content:space-between; font-size:10.5px; padding-bottom:7px; margin-bottom:6px }
+  .card img { display:block; width:100% }
+  .m { position:absolute; left:38px; right:38px; bottom:34px; display:grid; grid-template-columns:1fr 1fr; border-top:1px solid #111 }
+  .m div { padding-top:10px } .m b { display:block; font-size:24px; font-weight:540; letter-spacing:-.03em; line-height:1 }
+  .m span { display:block; margin-top:6px; font-size:11px; color:#6d6a63 }
+</style></head><body><div id="r"></div>
+<script>
+const S = {
+  st: { client:"SmileTutor", meta:"Tuition agency, Singapore", h:"Position one on Google for “tuition”.", bg:"#1f3a5f",
+        card:`<div class="card" style="background:#1f1f1f;color:#bdc1c6"><div class="q" style="border-bottom:1px solid #3c4043"><span>Google&nbsp;·&nbsp;<b style="color:#e8eaed;font-weight:600">tuition</b></span><b style="color:#fff">Position 1</b></div><img src="assets/st-result.png"></div>`,
+        m:[["+169%","Organic traffic"],["617","Keywords in the top 3"]] },
+  cd: { client:"CryptoDesk", meta:"Crypto exchange, Dubai", h:"First on Google in Dubai in five months.", bg:"#3e2a65",
+        card:`<div class="card" style="background:#fff;color:#5f6368"><div class="q" style="border-bottom:1px solid #eceef1"><span>Google&nbsp;·&nbsp;<b style="color:#202124;font-weight:600">crypto exchange in dubai</b></span><b style="color:#111">Position 1</b></div><img src="assets/cd-result.png"></div>`,
+        m:[["100+","Editorial placements"],["35+","Press releases, incl. Bitcoin.com"]] }
+};
+const k = location.hash.slice(1) || "st", p = S[k];
+document.getElementById("r").innerHTML = `<section class="s"><div class="top"><b>${p.client}</b><span>${p.meta}</span><span>Editorial HQ</span></div>
+  <h1>${p.h}</h1><div class="panel" style="background:${p.bg}">${p.card}</div>
+  <div class="m">${p.m.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}</div></section>`;
+</script></body></html>
